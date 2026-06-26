@@ -11,4 +11,5 @@
 # Tu as envoyé le contenu du (ou des) fichier(s) de configuration necessaire pour créer l'utilisateur Stéphane Groot.
 
 
-<img width="1197" height="1020" alt="Capture d&#39;écran 2026-06-26 214231" src="https://github.com/user-attachments/assets/d8a4c8b9-995a-4a94-9f0b-c687f24875a8" />
+<img width="1904" height="550" alt="image" src="https://github.com/user-attachments/assets/5117c505-0fe4-4854-adcf-d87eb671cefc" />
+
